@@ -1,0 +1,78 @@
+
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;       
+  max-width: 900px;  
+  margin: 0 auto;    
+  padding: 0 20px;   
+}
+
+.typeform-section {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  margin-bottom: 80px; 
+}
+
+[data-tf-live] {
+  height: 500px; 
+  width: 100%;
+}
+.form-card {
+  background: white;
+  padding: 40px;
+  margin: 60px auto;
+  max-width: 600px; 
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 300;
+  margin-bottom: 8px;
+  color: #7f8c8d;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  box-sizing: border-box; 
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #6D5DFE; 
+}
